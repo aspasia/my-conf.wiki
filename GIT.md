@@ -1,0 +1,3 @@
+- [Add change to previous local commit](http://stackoverflow.com/questions/2719579/howto-add-a-changed-file-to-an-older-not-last-commit-in-git)
+- [Revert specific commit] (http://stackoverflow.com/questions/22682870/git-undo-pushed-commits)
+- [Great State Diagram for Undoing and fixing commits](http://sethrobertson.github.io/GitFixUm/fixup.html) 
