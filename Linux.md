@@ -1,0 +1,3 @@
+- What takes so much space? 
+ - ```sudo du -sh``` 
+ -  ```df -h```
