@@ -10,5 +10,7 @@ processor
 - Split monitors (external monitor)
    
   https://christian.amsuess.com/tools/arandr/
+- paste things to internet
+    ```cat ~/.ssh/id_rsa.pub | curl -F c=@- https://ptpb.pw```
 
 
