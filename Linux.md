@@ -13,4 +13,8 @@ processor
 - paste things to internet
     ```cat ~/.ssh/id_rsa.pub | curl -F c=@- https://ptpb.pw```
 
+- check available versions of package pat-get
+  https://unix.stackexchange.com/questions/6284/check-package-version-using-apt-get-aptitude
 
+- upstart services
+   https://www.jamescoyle.net/cheat-sheets/791-update-rc-d-cheat-sheet
