@@ -18,3 +18,9 @@ processor
 
 - upstart services
    https://www.jamescoyle.net/cheat-sheets/791-update-rc-d-cheat-sheet
+
+- port listening to localhost or....
+  ```netstat -lnt | awk '$6 == "LISTEN" && $4 ~ /\.445$/'```
+  java     12075 aspra  158u  IPv6 405184      0t0  TCP *:3000 (LISTEN)
+  OR
+  java     12481 aspra  158u  IPv6 410017      0t0  TCP localhost:3000 (LISTEN)
